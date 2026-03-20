@@ -2,7 +2,7 @@ const loginUser = async (data) => {
   console.log(data)
  
  try{
-  return fetch("http://localhost:8080/api/login", {
+  return fetch("https://versal-backend-delta.vercel.app/api/login", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
@@ -18,7 +18,7 @@ const loginUser = async (data) => {
 
 const SignUp = async (data) => {
   try{
-  const response = await fetch("http://localhost:8080/api/register", {
+  const response = await fetch("https://versal-backend-delta.vercel.app/api/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -38,7 +38,7 @@ const getUserData = async () => {
   const token = localStorage.getItem("token");
 
   try {
-    const res = await fetch("http://localhost:8080/api/get-user", {
+    const res = await fetch("https://versal-backend-delta.vercel.app/api/get-user", {
       method: "GET",
       headers: {
         "Authorization": `Bearer ${token}`,
@@ -57,7 +57,7 @@ const getUserData = async () => {
 
 const getSelfData = async () => {
   const token = localStorage.getItem("token");
-  const res = await fetch("http://localhost:8080/api/me", {
+  const res = await fetch("https://versal-backend-delta.vercel.app/api/me", {
     headers: {
       Authorization: `Bearer ${token}`,
       'ngrok-skip-browser-warning': 'true'
@@ -70,7 +70,7 @@ const getSelfData = async () => {
 const updateprofile = async (formData) => {
   const token = localStorage.getItem("token");
 
-  const res = await fetch("http://localhost:8080/api/update-profile", {
+  const res = await fetch("https://versal-backend-delta.vercel.app/api/update-profile", {
     method: "PUT",
     headers: {
       // "Content-Type": "application/json",
@@ -85,7 +85,7 @@ const updateprofile = async (formData) => {
 
 const resetPasswordAPI=async(password, token) => {
  try{
-const response=await fetch(`http://localhost:8080/api/reset-password/${token}`,{
+const response=await fetch(`https://versal-backend-delta.vercel.app/api/reset-password/${token}`,{
    method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -102,7 +102,7 @@ const response=await fetch(`http://localhost:8080/api/reset-password/${token}`,{
 
  const sendOtpAPI = async (token) => {
   try {
-    const response = await fetch("http://localhost:8080/api/otp-send", {
+    const response = await fetch("https://versal-backend-delta.vercel.app/api/otp-send", {
       method: "POST",
       headers: {
         Authorization: `Bearer ${token}`,
@@ -119,7 +119,7 @@ const response=await fetch(`http://localhost:8080/api/reset-password/${token}`,{
 
  const verifyOtpAPI = async (otp, token) => {
   try {
-    const res = await fetch("http://localhost:8080/api/verify-otp", {
+    const res = await fetch("https://versal-backend-delta.vercel.app/api/verify-otp", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
