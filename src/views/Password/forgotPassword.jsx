@@ -12,7 +12,7 @@ const ForgotPassword = () => {
     e.preventDefault();
 
     try {
-      const res = await fetch("http://localhost:8080/api/forgot-password", {
+      const res = await fetch("https://versal-backend-delta.vercel.app/api/forgot-password", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
