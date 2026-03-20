@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import './ForgotPassword.css'; // Importing the CSS styles
+import './forgotPassword.css'; // Importing the CSS styles
 
 const ForgotPassword = () => {
   const [email, setEmail] = useState('');
