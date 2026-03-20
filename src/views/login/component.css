@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://t3.ftcdn.net/jpg/08/68/51/04/360_F_868510427_vsvN67LV1zSmLMyXMOFG05tRCmTAj1xL.jpg') no-repeat center/cover fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.login-form {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.login-form h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-shadow: 0 0 5px #fff;
+}
+
+.login-form input, .login-form button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input {
+  background: rgba(255, 255, 255, 0.3);
+  /* color: #fff; */
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+input::placeholder {
+  color: #eee;
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.6);
+  color: #000;
+  border: 1px solid #1E90FF;
+}
+
+button[type="submit"] {
+  background: #1E90FF;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0d6efd;
+}
+.login-label {
+  display: block;
+  text-align: left;
+  margin: 5px 0 5px 15px;
+  font-size: 0.9rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.success-message {
+  color: #b0f2b6;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+.signup-link, .forgetPassword-link {
+  background: none;
+  border: none;
+  color: #87CEFA;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.signup-link:hover, .forgetPassword-link:hover {
+  color: #1E90FF;
+}
+
+input:focus, button:focus {
+  outline: 3px solid #1E90FF;
+}

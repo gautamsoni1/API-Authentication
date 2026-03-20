@@ -1,0 +1,80 @@
+.signup-container {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 15px;
+  width: 400px;
+  height: 600px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.signup-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 5px #fff;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+  box-sizing: border-box;
+}
+
+.input-group input::placeholder {
+  color: #888;
+}
+
+.input-group input:focus {
+  border-color: #1E90FF;
+  background-color: rgba(255, 255, 255, 1);
+  outline: none;
+}
+
+.signup-container button[type="submit"] {
+  width: 100%;
+  padding: 15px;
+  background-color: #1E90FF;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.signup-container button[type="submit"]:hover {
+  background-color: #0d6efd;
+}
+
+.success-message {
+  color: #b0f2b6;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+.login-link {
+  color: #87CEFA;
+  font-size: 1rem;
+  margin-top: 20px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.login-link:hover {
+  color: #1E90FF;
+}
